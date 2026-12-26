@@ -1,18 +1,18 @@
-# My-final-pCrop Disease Detector
+# Crop Disease Detector
 Crop Disease Detector
 
 Final project for the Building AI course
 
-Summary
+## Summary
 This project is an AI idea that helps farmers identify diseases in crop leaves from a photo taken with a mobile phone. The user takes a picture of a leaf and the system predicts which disease it has, or whether the leaf is healthy.
 
-Background
+## Background
 Many farmers lose their crops because plant diseases are detected too late.
 - Farmers often do not know which disease is affecting their crop
 - Expert advice is not always available in villages
 - Wrong pesticide use wastes money and harms the soil
 
-How is it used?
+## How is it used?
 The farmer opens the app, takes a photo of a leaf, and the AI gives the most likely disease with a probability. It also suggests the next step, for example contacting an agriculture expert.
 
 Data sources and AI methods
